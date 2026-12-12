@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Motion Director"
+  short_description: "Direct and render code-driven product launch videos"
+  default_prompt: "Use $product-motion-director to turn this project into a 30-second launch film with real product captures."

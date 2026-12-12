@@ -1,0 +1,17 @@
+{
+  "name": "product-motion-starter",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx ProductFilm out/film.mp4",
+    "preview": "remotion render src/index.jsx ProductFilm out/preview.mp4 --scale=0.5",
+    "still": "remotion still src/index.jsx ProductFilm out/frame.png",
+    "check": "node src/plan.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  }
+}

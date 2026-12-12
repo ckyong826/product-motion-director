@@ -1,0 +1,14 @@
+{
+  "fps": 60,
+  "bpm": 120,
+  "paper": "#F5F0E4",
+  "ink": "#191915",
+  "accent": "#FF5123",
+  "brand": "Offset",
+  "shots": [
+    {"kind": "title", "beats": 4, "text": "Bend the grid."},
+    {"kind": "demo", "beats": 8, "text": "Wave editor"},
+    {"kind": "art", "beats": 4, "text": "Full bleed"},
+    {"kind": "close", "beats": 4, "text": "Offset"}
+  ]
+}

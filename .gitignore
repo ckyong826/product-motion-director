@@ -1,0 +1,10 @@
+node_modules/
+out/
+.env*
+*.log
+.DS_Store
+Thumbs.db
+.remotion/
+.cache/
+**/public/*
+!**/public/.gitkeep
