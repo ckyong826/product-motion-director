@@ -2,9 +2,13 @@
 
 An agent skill for **Codex and Claude Code** that turns a software workflow into a short, editable product film. Start with a repository, a recording or a pair of screenshots. Pick the moment that proves the feature works, then build the edit around it.
 
-![Offset motion study. A moving slider bends horizontal lines into waves beneath an orange sun.](media/offset.gif)
+## GoCode launch film
 
-*Offset* is a fictional design tool. This silent 10-second study comes from the [included Remotion project](skills/product-motion-director/assets/remotion). The GIF is a reduced preview. The project renders a 1080p MP4 at 60 fps.
+[![GoCode launch film preview. A pixel mascot introduces file selection, diff review and an approved edit.](media/gocode.gif)](https://raw.githubusercontent.com/ckyong826/product-motion-director/main/media/gocode.mp4)
+
+**[Full film with sound](https://raw.githubusercontent.com/ckyong826/product-motion-director/main/media/gocode.mp4)** · 30 seconds · 1080p · 60 fps · [GoCode on GitHub](https://github.com/ckyong826/gocode)
+
+The film follows one edit in [GoCode](https://github.com/ckyong826/gocode). Select `client.go`, review the change from one retry to three, then approve it. A scripted model response drove GoCode’s terminal UI and the test verified the file change. The film pairs those captures with a 3D version of the [pixel mascot](https://github.com/ckyong826/gocode/blob/fc16c79013fc34bc5f550e41c5af6515e0d1077c/internal/client/mascot.go) and an original electronic score. [GoCode credits](media/gocode-license.txt)
 
 ## Install
 
@@ -20,7 +24,11 @@ For Codex use `$product-motion-director`. For Claude Code use `/product-motion-d
 
 For a smaller task, ask for a [storyboard](skills/product-motion-director/references/terminal-example.md) or a [frame-by-frame review](skills/product-motion-director/references/review.md).
 
-## Render the sample
+## Render the Offset sample
+
+![Offset motion study. A moving slider bends horizontal lines into waves beneath an orange sun.](media/offset.gif)
+
+*Offset* is a fictional design tool. This silent 10-second study comes from the [included Remotion project](skills/product-motion-director/assets/remotion). The GIF is a reduced preview. The project renders a 1080p MP4 at 60 fps.
 
 With Git, Node.js 22 or 24 and npm installed, run the following in a fresh directory. The first render may download a headless browser.
 
